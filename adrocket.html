@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AdRocket Co.</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom right, #f2f2f2, #ffffff);
+      color: #333;
+      line-height: 1.6;
+    }
+    header, footer {
+      background: #1d3557;
+      color: #fff;
+      text-align: center;
+      padding: 20px 0;
+    }
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      background: #457b9d;
+      padding: 20px 0;
+    }
+    nav ul li {
+      margin: 0 10px;
+    }
+    nav ul li a {
+      display: inline-block;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: transform 0.3s ease,color 0.3s ease;
+    }
+    nav ul li a:hover {
+      color: beige;
+      transform: scale(1.2);
+    }
+    .container {
+      max-width: 1100px;
+      margin: 20px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    h2 {
+      color: #1d3557;
+      margin-bottom: 15px;
+      border-left: 5px solid #e63946;
+      padding-left: 10px;
+    }
+    .icons {
+      display: flex;
+      justify-content: space-around;
+      text-align: center;
+      margin-top: 20px;
+    }
+    .icon {
+      font-size: 2em;
+    }
+    .calculator p
+    {
+        margin: 0 20px;
+    }
+    input, button, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background: #e63946;
+      color: #fff;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    button:hover {
+      background: #d62828;
+    }
+    #metrics li
+    {
+      margin-left: 30px;
+    }
+    #chatWindow {
+      background: #f1f1f1;
+      padding: 10px;
+      height: 150px;
+      overflow-y: auto;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    #priceOutput {
+      margin-top: 10px;
+      font-weight: bold;
+      color: #2a9d8f;
+    }
+    #social-media p
+    {
+        list-style: none;
+    }
+    #social-media p a
+    {
+        padding: 10px;
+        text-decoration: none;
+        color: rgb(34, 30, 30);
+    }
+    #social-media p a:hover
+    {
+        text-decoration: underline;
+    }
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+      }
+      .icons {
+        flex-direction: column;
+        align-items: center;
+      }
+      .icon {
+        margin-bottom: 20px;
+      }
+    }
+  </style>
+
+</head>
+<body>
+  <header>
+    <h1>AdRocket Co.</h1>
+    <p>Marketing Agency Website</p>
+    <p>Performance-driven marketing for startups</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#calculator">Pricing</a></li>
+      <li><a href="#metrics">Success</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#consult">Consultation</a></li>
+      <li><a href="#chatbot">Chat Bot</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <section id="about">
+      <h2>About Us</h2>
+      <p><b>Your Growth Is Our Mission.</b><br>We believe every startup deserves a chance to be seen. That’s why we’re building a platform dedicated to helping new businesses grow through powerful, targeted advertising that gets results.</p>
+    </section>
+
+    <section id="services">
+      <h2>Our Services</h2>
+      <div class="icons">
+        <div class="icon">📈<br />SEO</div>
+        <div class="icon">📊<br />Analytics</div>
+        <div class="icon">📱<br />Social Media</div>
+      </div>
+    </section>
+
+    <section id="calculator">
+      <h2>Pricing Calculator</h2>
+      <p>We let you know that our cost per service is <b>₹199</b>.Now give how many services you want in the given below input box and know the cost for that.</p>
+      <label>Number of Services:</label>
+      <input type="number" id="servicesCount" />
+      <button onclick="calculatePrice()">Calculate</button>
+      <p id="priceOutput"></p>
+    </section>
+
+    <section id="metrics">
+      <h2>Client Success Metrics</h2>
+      <ul>
+        <li>60% average increase in brand visibility within the first 3 months</li>
+        <li>50+ startups successfully scaled</li>
+        <li>95% client satisfaction rate based on feedback surveys</li>
+        <li>3.5x improvement in customer engagement for promoted startups</li>
+        <li>+230% average increase in web traffic within 90 days</li>
+        <li>And Many More.......</li>
+      </ul>
+    </section>
+
+    <section id="blog">
+      <h2>Blog</h2>
+      <p><strong>Why Advertising Is the Secret Weapon for Startup Growth ?</strong><br>In today’s fast-paced digital world, even the most innovative startups struggle to grow without visibility. Advertising is more than just promotion — it's a strategic tool that puts your product in front of the right people at the right time. It helps you build awareness, validate your ideas, attract early adopters, and create momentum when it matters most.</p>
+    </section>
+
+    <section id="consult">
+      <h2>Free Consultation</h2>
+      <form onsubmit="showSuccess(event)">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Email" required />
+        <textarea placeholder="Your message"></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <section id="chatbot">
+      <h2>ChatBot</h2>
+      <div id="chatWindow">
+        <p><strong>Bot:</strong> Hello! How can I help you today?</p>
+      </div>
+      <input type="text" id="userInput" placeholder="Type your message..." />
+      <button onclick="simulateChat()">Send</button>
+    </section>
+    <section id="social-media">
+        <h2>Contact Us</h2>
+        <p>
+            📧<a href="mailto:nithinreddylingamdinne@gmail.com">Email Us</a><br>
+            📞<a href="tel:+917569332095">Call Us</a><br>
+            💬<a href="www.instagram.com">DM Us</a>
+        </p>  
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 AdRocket Co. All rights reserved.</p>
+  </footer>
+
+  <script>
+     function calculatePrice()
+    {
+        const countInput = document.getElementById("servicesCount").value;
+        const count = parseInt(countInput, 10);
+
+        if (isNaN(count) || count < 0) {
+        document.getElementById("priceOutput").innerText = "❗ Please enter a valid non-negative number.";
+        return;
+        }
+
+        const price = count * 199;
+        document.getElementById("priceOutput").innerText = "Estimated Monthly Cost: ₹" + price.toLocaleString("en-IN");
+    }
+    function simulateChat()
+    {
+        const input = document.getElementById("userInput").value.trim();
+        const chat = document.getElementById("chatWindow");
+
+        if (input !== "") {
+            chat.innerHTML += `<p><strong>You:</strong> ${input}</p>`;
+            setTimeout(() => {
+            chat.innerHTML += `<p><strong>Bot:</strong> Sorry, I'm just a static bot, please contact the officials.</p>`;
+            chat.scrollTop = chat.scrollHeight;
+            }, 500);
+
+            document.getElementById("userInput").value = "";
+        }
+    }
+
+    function showSuccess(event){
+      event.preventDefault();
+      alert("Your Details Submitted Successfully");
+    }
+  </script>
+</body>
+</html>
